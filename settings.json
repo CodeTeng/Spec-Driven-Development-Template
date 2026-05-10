@@ -9,6 +9,7 @@
       "Bash(npx:*)",
       "Bash(node:*)",
       "Bash(bun:*)",
+      "Bash(openspec:*)",
       "Bash(python3:*)",
       "Bash(java:*)",
       "Bash(go:*)",
